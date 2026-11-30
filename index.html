@@ -14,7 +14,15 @@
     />
     <meta name="keywords" content="Pranav Dalvi, Software Engineer, Full Stack Developer, React, Next.js, Node.js, Python, Machine Learning, IIT Bombay, Portfolio" />
     <meta name="author" content="Pranav Dalvi" />
-    <meta name="theme-color" content="#090f1d" />
+    <meta name="theme-color" content="#f1f0ea" />
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "light" || t === "dark") {
+          document.documentElement.dataset.theme = t;
+        }
+      } catch (e) {}
+    </script>
 
     <!-- Open Graph / Facebook / LinkedIn -->
     <meta property="og:type" content="website" />

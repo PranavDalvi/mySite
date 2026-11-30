@@ -48,7 +48,7 @@ export default function AllProjects() {
                 className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-mono transition-all duration-200 cursor-pointer ${
                   active
                     ? "bg-accent text-on-accent font-bold shadow-md scale-[1.02]"
-                    : "bg-surface/80 text-ink-muted hover:text-ink hover:border-line/20 border border-line/10"
+                    : "bg-surface/80 text-ink-muted hover:text-ink hover:border-accent/50 border border-line"
                 }`}
               >
                 <span>{cat}</span>

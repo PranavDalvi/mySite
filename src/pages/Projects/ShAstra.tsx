@@ -32,7 +32,7 @@ const ShAstra: React.FC = () => {
       <main className="flex-1 max-w-4xl mx-auto px-4 py-8 md:py-12 space-y-10 leading-relaxed">
         {/* Header / Hero */}
         <section className="text-center space-y-4">
-          <span className="inline-flex px-3.5 py-1 rounded-full border border-line-tint/35 bg-surface-tint/60 text-xs uppercase tracking-[0.16em] text-accent-soft">
+          <span className="inline-flex px-3.5 py-1 rounded-full border border-line-tint bg-surface-tint/60 text-xs uppercase tracking-[0.16em] text-accent-soft">
             Excellitude Pvt Ltd &bull; Full Stack Developer
           </span>
           <h1 className="display-face text-3xl md:text-5xl font-bold text-ink leading-tight">
@@ -58,7 +58,7 @@ const ShAstra: React.FC = () => {
         </section>
 
         {/* Hero Image */}
-        <div className="rounded-2xl overflow-hidden border border-line-tint/30 shadow-[0_20px_45px_rgba(4,9,18,0.5)]">
+        <div className="rounded-2xl overflow-hidden border border-line-tint shadow-xl">
           <img
             src={shastraImage}
             alt="SH+ASTRA Cyber Risk Assessment Platform Preview"
@@ -69,9 +69,9 @@ const ShAstra: React.FC = () => {
         </div>
 
         {/* Overview & Abstract */}
-        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint/25 shadow-[0_16px_34px_rgba(2,9,20,0.4)] space-y-4">
+        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint space-y-4">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint/25">
+            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint">
               <ShieldCheck className="w-6 h-6 text-accent-soft" />
             </div>
             <h2 className="display-face text-2xl font-bold text-ink">Project Overview & Abstract</h2>
@@ -80,7 +80,7 @@ const ShAstra: React.FC = () => {
             Engineered at <strong className="text-ink">Excellitude Pvt Ltd</strong>, SH+ASTRA simplifies and accelerates enterprise cybersecurity maturity assessments. Transforming cumbersome audit spreadsheets into an interactive SaaS platform, SH+ASTRA systematically benchmarks an organization against the 6 core pillars of the <strong className="text-ink">NIST Cybersecurity Framework 2.0</strong> (Govern, Identify, Protect, Detect, Respond, Recover).
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
-            <div className="p-4 rounded-xl bg-surface-panel/60 border border-line-tint/20 space-y-1.5">
+            <div className="p-4 rounded-xl bg-surface-panel/60 border border-line-tint space-y-1.5">
               <div className="flex items-center gap-2">
                 <ClipboardList className="w-4 h-4 text-accent-soft" />
                 <h3 className="font-semibold text-accent-soft text-base">NIST CSF 2.0 Audit Workflow</h3>
@@ -89,7 +89,7 @@ const ShAstra: React.FC = () => {
                 Interactive audit questionnaires mapping controls to NIST categories, subcategories, implementation tiers, and organizational profiles.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-surface-panel/60 border border-line-tint/20 space-y-1.5">
+            <div className="p-4 rounded-xl bg-surface-panel/60 border border-line-tint space-y-1.5">
               <div className="flex items-center gap-2">
                 <BrainCircuit className="w-4 h-4 text-accent-secondary-soft" />
                 <h3 className="font-semibold text-accent-secondary-soft text-base">AI-Enhanced Executive Reports</h3>
@@ -102,9 +102,9 @@ const ShAstra: React.FC = () => {
         </section>
 
         {/* Key Engineering Responsibilities */}
-        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint/25 shadow-[0_16px_34px_rgba(2,9,20,0.4)] space-y-6">
+        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint space-y-6">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint/25">
+            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint">
               <Layers className="w-6 h-6 text-accent-secondary-soft" />
             </div>
             <h2 className="display-face text-2xl font-bold text-ink">Key Responsibilities & Engineering Contributions</h2>
@@ -127,16 +127,16 @@ const ShAstra: React.FC = () => {
         </section>
 
         {/* Core Pillars & Features */}
-        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint/25 shadow-[0_16px_34px_rgba(2,9,20,0.4)] space-y-6">
+        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint space-y-6">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint/25">
+            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint">
               <PieChart className="w-6 h-6 text-accent-tertiary-soft" />
             </div>
             <h2 className="display-face text-2xl font-bold text-ink">Evaluation Capabilities & Framework Coverage</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="p-5 rounded-xl bg-surface-panel/60 border border-line-tint/20 space-y-2">
+            <div className="p-5 rounded-xl bg-surface-panel/60 border border-line-tint space-y-2">
               <div className="flex items-center gap-2">
                 <FileSpreadsheet className="w-5 h-5 text-accent-soft" />
                 <h3 className="font-semibold text-accent-soft">Hierarchical Scoring Engine</h3>
@@ -145,7 +145,7 @@ const ShAstra: React.FC = () => {
                 Aggregates question responses across Govern, Identify, Protect, Detect, Respond, and Recover to generate weighted compliance scores and gap visualizations.
               </p>
             </div>
-            <div className="p-5 rounded-xl bg-surface-panel/60 border border-line-tint/20 space-y-2">
+            <div className="p-5 rounded-xl bg-surface-panel/60 border border-line-tint space-y-2">
               <div className="flex items-center gap-2">
                 <BrainCircuit className="w-5 h-5 text-accent-secondary-soft" />
                 <h3 className="font-semibold text-accent-secondary-soft">Remediation Roadmaps</h3>
@@ -158,9 +158,9 @@ const ShAstra: React.FC = () => {
         </section>
 
         {/* Deployment / Offline Note */}
-        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint/25 shadow-[0_16px_34px_rgba(2,9,20,0.4)] space-y-4">
+        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint space-y-4">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint/25">
+            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint">
               <Info className="w-6 h-6 text-accent-secondary-soft" />
             </div>
             <h2 className="display-face text-2xl font-bold text-ink">Project Status & Deployment Details</h2>

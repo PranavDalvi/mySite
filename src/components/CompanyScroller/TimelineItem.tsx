@@ -10,7 +10,7 @@ export const TimelineItem = ({
   projectName,
 }: Experience) => {
   return (
-    <div className="transperent-card p-5 md:p-7 rounded-2xl border border-line/10 hover:border-accent/30 transition-all duration-200">
+    <div className="transperent-card p-5 md:p-7 rounded-2xl border border-line hover:border-accent/50 transition-all duration-200">
       <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-2">
         <div className="flex flex-wrap items-center gap-2">
           <h3 className="text-lg md:text-xl font-bold text-ink">

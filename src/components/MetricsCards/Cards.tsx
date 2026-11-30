@@ -10,7 +10,7 @@ interface CardProps {
 
 const Cards = ({ value, label, description, tag, icon }: CardProps) => {
   return (
-    <div className="w-full p-5 sm:p-6 flex flex-col justify-between transperent-card rounded-2xl border border-line/10 hover:border-accent/30 transition-all duration-200 group">
+    <div className="w-full p-5 sm:p-6 flex flex-col justify-between transperent-card rounded-2xl border border-line hover:border-accent/50 transition-all duration-200 group">
       <div>
         <div className="flex items-center justify-between mb-3">
           {tag && (
@@ -25,7 +25,7 @@ const Cards = ({ value, label, description, tag, icon }: CardProps) => {
         </div>
         <div className="text-sm font-semibold text-ink-body mb-1">{label}</div>
       </div>
-      <p className="text-xs text-ink-subtle leading-relaxed mt-2 pt-2 border-t border-line/5">
+      <p className="text-xs text-ink-subtle leading-relaxed mt-2 pt-2 border-t border-line/60">
         {description}
       </p>
     </div>

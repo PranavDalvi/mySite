@@ -49,7 +49,7 @@ const Hero = () => {
             type="button"
             onClick={copyEmail}
             title="Copy email to clipboard"
-            className="w-full sm:w-auto px-5 py-3.5 rounded-xl border border-line/10 bg-surface/80 hover:bg-surface text-ink-muted hover:text-ink transition-all text-xs font-mono inline-flex items-center justify-center gap-1.5 cursor-pointer shadow-sm min-h-[44px]"
+            className="w-full sm:w-auto px-5 py-3.5 rounded-xl border border-line bg-surface/80 hover:bg-surface text-ink-muted hover:text-ink transition-all text-xs font-mono inline-flex items-center justify-center gap-1.5 cursor-pointer shadow-sm min-h-[44px]"
           >
             {copied ? (
               <>

@@ -7,7 +7,7 @@ const Batch = ({
 }: BatchProps) => {
   return (
     <div
-      className="inline-flex items-center gap-1.5 rounded-md py-0.5 px-2 text-[11px] font-mono bg-surface/90 text-ink-muted border border-line/10 hover:border-accent/30 hover:text-ink transition-all duration-150"
+      className="inline-flex items-center gap-1.5 rounded-md py-0.5 px-2 text-[11px] font-mono bg-surface/90 text-ink-muted border border-line hover:border-accent/50 hover:text-ink transition-all duration-150"
     >
       {Icon ? (
         <span

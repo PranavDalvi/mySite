@@ -9,13 +9,13 @@ interface ValueCardProps {
 
 const ValueCard = ({ icon, tag, title, description }: ValueCardProps) => {
   return (
-    <div className="w-full h-full p-6 flex flex-col justify-between transperent-card rounded-2xl border border-line/10 hover:border-accent/30 transition-all duration-200 group">
+    <div className="w-full h-full p-6 flex flex-col justify-between transperent-card rounded-2xl border border-line hover:border-accent/50 transition-all duration-200 group">
       <div>
         <div className="flex items-center justify-between mb-4">
-          <div className="p-2.5 rounded-xl bg-surface/90 border border-line/10 text-accent group-hover:text-accent-soft group-hover:border-accent/30 transition-all">
+          <div className="p-2.5 rounded-xl bg-surface/90 border border-line text-accent group-hover:text-accent-soft group-hover:border-accent/50 transition-all">
             {icon}
           </div>
-          <span className="font-mono text-[10px] tracking-wider uppercase px-2 py-0.5 rounded bg-surface text-ink-subtle border border-line/5">
+          <span className="font-mono text-[10px] tracking-wider uppercase px-2 py-0.5 rounded bg-surface text-ink-subtle border border-line/60">
             {tag}
           </span>
         </div>

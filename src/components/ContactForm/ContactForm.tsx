@@ -32,7 +32,7 @@ export const ContactForm = () => {
     "block text-ink-body font-medium mb-1.5 text-xs uppercase tracking-wider font-mono";
 
   const fieldClass =
-    "w-full p-3 bg-surface-deep/80 text-ink rounded-xl border border-line/10 placeholder:text-ink-faint focus:outline-none focus:border-accent/60 focus:ring-1 focus:ring-accent/40 transition-all text-sm";
+    "w-full p-3 bg-surface-deep/80 text-ink rounded-xl border border-line placeholder:text-ink-faint focus:outline-none focus:border-accent/60 focus:ring-1 focus:ring-accent/40 transition-all text-sm";
 
   return (
     <div className="mt-14 md:mt-24">
@@ -52,7 +52,7 @@ export const ContactForm = () => {
       </div>
 
       <div className="flex flex-col-reverse md:flex-row gap-6 items-stretch justify-center px-4 md:px-0 max-w-4xl mx-auto">
-        <div className="w-full md:w-3/5 flex flex-col transperent-card p-6 md:p-8 rounded-2xl border border-line/10 shadow-xl">
+        <div className="w-full md:w-3/5 flex flex-col transperent-card p-6 md:p-8 rounded-2xl border border-line shadow-xl">
           <form onSubmit={handleSubmit} className="flex flex-col flex-1">
             <div className="mb-4">
               <label htmlFor="name" className={fieldLabelClass}>
@@ -103,7 +103,7 @@ export const ContactForm = () => {
               <button
                 type="button"
                 onClick={copyEmail}
-                className="px-4 py-3 rounded-xl border border-line/10 bg-surface text-ink-muted hover:text-ink hover:border-line/20 transition-all text-xs font-mono inline-flex items-center justify-center gap-1.5 cursor-pointer"
+                className="px-4 py-3 rounded-xl border border-line bg-surface text-ink-muted hover:text-ink hover:border-accent/50 transition-all text-xs font-mono inline-flex items-center justify-center gap-1.5 cursor-pointer"
               >
                 {copied ? (
                   <>
@@ -119,7 +119,7 @@ export const ContactForm = () => {
           </form>
         </div>
 
-        <div className="w-full md:w-2/5 overflow-hidden transperent-card rounded-2xl flex-shrink-0 border border-line/10 shadow-xl hidden sm:block">
+        <div className="w-full md:w-2/5 overflow-hidden transperent-card rounded-2xl flex-shrink-0 border border-line shadow-xl hidden sm:block">
           <img
             src={cimage}
             alt="Contact"

@@ -29,11 +29,11 @@ export const ResumeModal = ({ isOpen, onClose }: ResumeModalProps) => {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 md:p-6 bg-surface-deep/80 backdrop-blur-md animate-fadeIn">
       {/* Modal Container */}
-      <div className="relative w-full max-w-5xl h-[92vh] flex flex-col bg-surface border border-line/10 rounded-2xl shadow-2xl overflow-hidden">
+      <div className="relative w-full max-w-5xl h-[92vh] flex flex-col bg-surface border border-line rounded-2xl shadow-2xl overflow-hidden">
         {/* Header Bar */}
-        <div className="flex flex-wrap items-center justify-between gap-3 px-5 py-3.5 border-b border-line/10 bg-surface-deep/90">
+        <div className="flex flex-wrap items-center justify-between gap-3 px-5 py-3.5 border-b border-line bg-surface-deep/90">
           <div className="flex items-center gap-2.5">
-            <div className="p-1.5 rounded-lg bg-surface border border-line/10 text-accent">
+            <div className="p-1.5 rounded-lg bg-surface border border-line text-accent">
               <Sparkles size={16} />
             </div>
             <div>
@@ -61,7 +61,7 @@ export const ResumeModal = ({ isOpen, onClose }: ResumeModalProps) => {
             <Link
               to="/resume"
               onClick={onClose}
-              className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-mono text-ink-muted hover:text-ink border border-line/10 hover:bg-line/5 transition-all"
+              className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-mono text-ink-muted hover:text-ink border border-line hover:bg-line/20 transition-all"
             >
               <ExternalLink size={12} /> Full Page
             </Link>

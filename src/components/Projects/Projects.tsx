@@ -54,7 +54,7 @@ export default function Projects() {
               className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-mono transition-all duration-200 cursor-pointer ${
                 active
                   ? "bg-accent text-on-accent font-bold shadow-md scale-[1.02]"
-                  : "bg-surface/80 text-ink-muted hover:text-ink hover:border-line/20 border border-line/10"
+                  : "bg-surface/80 text-ink-muted hover:text-ink hover:border-accent/50 border border-line"
               }`}
             >
               <Icon size={14} className={active ? "text-on-accent" : "text-accent"} />
@@ -74,7 +74,7 @@ export default function Projects() {
       <div className="px-4 mt-8 flex justify-center">
         <Link
           to={"/projects"}
-          className="px-5 py-2.5 bg-surface hover:bg-surface/80 text-ink-body hover:text-ink border border-line/10 hover:border-accent/30 rounded-xl font-medium text-sm transition-all shadow-sm inline-flex items-center gap-2"
+          className="px-5 py-2.5 bg-surface hover:bg-surface/80 text-ink-body hover:text-ink border border-line hover:border-accent/50 rounded-xl font-medium text-sm transition-all shadow-sm inline-flex items-center gap-2"
         >
           View all {projects.length} projects archive &rarr;
         </Link>

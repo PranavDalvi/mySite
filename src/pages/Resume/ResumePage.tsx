@@ -12,9 +12,9 @@ export const ResumePage: React.FC = () => {
 
       <main className="flex-1 max-w-5xl mx-auto px-4 py-6 md:py-8 space-y-6 w-full">
         {/* Actions Bar */}
-        <div className="no-print flex flex-col sm:flex-row items-center justify-between gap-4 transperent-card p-4 sm:p-5 rounded-2xl border border-line/10 shadow-xl">
+        <div className="no-print flex flex-col sm:flex-row items-center justify-between gap-4 transperent-card p-4 sm:p-5 rounded-2xl border border-line shadow-xl">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-surface border border-line/10 text-accent">
+            <div className="p-2.5 rounded-xl bg-surface border border-line text-accent">
               <Sparkles className="w-5 h-5" />
             </div>
             <div>

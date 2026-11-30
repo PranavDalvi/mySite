@@ -14,11 +14,11 @@ export default function ProjectCard({ project }: ProjectCardProps) {
     (project.url.startsWith("http://") || project.url.startsWith("https://"));
 
   const cardClass =
-    "group w-full transperent-card rounded-2xl border border-line/10 p-5 flex flex-col hover:border-accent/30 hover:translate-y-[-2px] transition-all duration-200";
+    "group w-full transperent-card rounded-2xl border border-line p-5 flex flex-col hover:border-accent/50 hover:translate-y-[-2px] transition-all duration-200";
 
   const content = (
     <>
-      <div className="rounded-xl overflow-hidden mb-4 border border-line/10 bg-surface-deep/80 relative group-hover:border-accent/30 transition-all">
+      <div className="rounded-xl overflow-hidden mb-4 border border-line bg-surface-deep/80 relative group-hover:border-accent/50 transition-all">
         <img
           src={project.image}
           alt={project.projectName}
@@ -27,7 +27,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           className="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-[1.03]"
         />
         {project.for && (
-          <span className="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-wider bg-surface-deep/80 text-accent-soft border border-line/10 backdrop-blur-md">
+          <span className="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono uppercase tracking-wider bg-surface-deep/80 text-accent-soft border border-line backdrop-blur-md">
             {project.for}
           </span>
         )}
@@ -50,7 +50,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         {project.description}
       </p>
 
-      <div className="flex flex-wrap gap-1.5 mt-auto pt-3 border-t border-line/5">
+      <div className="flex flex-wrap gap-1.5 mt-auto pt-3 border-t border-line/60">
         {project.techStack?.map((t) => {
           const meta = techStackIcons[t];
           return (

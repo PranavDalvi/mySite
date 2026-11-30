@@ -1,6 +1,7 @@
 import React from "react";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 import { useNavigate } from "react-router-dom";
+import ThemeToggle from "../ThemeToggle/ThemeToggle";
 
 interface ProjectHeaderProps {
   title: string;
@@ -27,12 +28,12 @@ const ProjectHeader: React.FC<ProjectHeaderProps> = ({
 
   return (
     <header className="sticky top-4 z-40 px-2 md:px-0 mb-6">
-      <div className="transperent-card rounded-2xl p-3 flex items-center justify-between border border-line/10 shadow-xl backdrop-blur-xl">
+      <div className="transperent-card rounded-2xl p-3 flex items-center justify-between border border-line shadow-xl backdrop-blur-xl">
         <button
           type="button"
           onClick={handleGoBack}
           aria-label="Go back"
-          className="inline-flex items-center justify-center p-2 text-ink-muted bg-surface border border-line/10 hover:border-accent/30 hover:text-ink rounded-xl transition-all cursor-pointer text-xs font-medium gap-1.5"
+          className="inline-flex items-center justify-center p-2 text-ink-muted bg-surface border border-line hover:border-accent/50 hover:text-ink rounded-xl transition-all cursor-pointer text-xs font-medium gap-1.5"
         >
           <ArrowLeft size={16} />
           <span className="hidden sm:inline">Back</span>
@@ -42,20 +43,21 @@ const ProjectHeader: React.FC<ProjectHeaderProps> = ({
           {title}
         </h1>
 
-        {url ? (
-          <a
-            className="inline-flex items-center justify-center p-2 text-ink-muted bg-surface border border-line/10 hover:border-accent/30 hover:text-ink rounded-xl transition-all text-xs font-medium gap-1.5"
-            href={url}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`Open ${title} external link (opens in a new tab)`}
-          >
-            <span className="hidden sm:inline">Open Link</span>
-            <ExternalLink size={14} className="text-accent" />
-          </a>
-        ) : (
-          <div className="w-16" aria-hidden />
-        )}
+        <div className="flex items-center gap-2">
+          <ThemeToggle />
+          {url && (
+            <a
+              className="inline-flex items-center justify-center p-2 text-ink-muted bg-surface border border-line hover:border-accent/50 hover:text-ink rounded-xl transition-all text-xs font-medium gap-1.5"
+              href={url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Open ${title} external link (opens in a new tab)`}
+            >
+              <span className="hidden sm:inline">Open Link</span>
+              <ExternalLink size={14} className="text-accent" />
+            </a>
+          )}
+        </div>
       </div>
     </header>
   );

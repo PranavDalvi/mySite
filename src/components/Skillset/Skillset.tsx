@@ -105,12 +105,12 @@ export const Skillset = () => {
         {categories.map((cat) => (
           <div
             key={cat.title}
-            className="transperent-card p-6 md:p-7 rounded-2xl border border-line/10 hover:border-accent/30 transition-all duration-200 flex flex-col justify-between group"
+            className="transperent-card p-6 md:p-7 rounded-2xl border border-line hover:border-accent/50 transition-all duration-200 flex flex-col justify-between group"
           >
             <div>
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center gap-3">
-                  <div className="p-2.5 rounded-xl bg-surface/90 border border-line/10 group-hover:border-accent/30 transition-all">
+                  <div className="p-2.5 rounded-xl bg-surface/90 border border-line group-hover:border-accent/50 transition-all">
                     {cat.icon}
                   </div>
                   <div>
@@ -119,7 +119,7 @@ export const Skillset = () => {
                     </h3>
                   </div>
                 </div>
-                <span className="font-mono text-[10px] tracking-wider uppercase px-2 py-0.5 rounded bg-surface text-ink-subtle border border-line/5">
+                <span className="font-mono text-[10px] tracking-wider uppercase px-2 py-0.5 rounded bg-surface text-ink-subtle border border-line/60">
                   {cat.tag}
                 </span>
               </div>
@@ -128,11 +128,11 @@ export const Skillset = () => {
                 {cat.summary}
               </p>
 
-              <div className="flex flex-wrap gap-2 pt-2 border-t border-line/5">
+              <div className="flex flex-wrap gap-2 pt-2 border-t border-line/60">
                 {cat.skills.map((skill) => (
                   <span
                     key={skill}
-                    className="px-2.5 py-1 rounded-lg text-xs font-mono bg-surface/80 text-ink-muted border border-line/[0.08] hover:border-accent/40 hover:text-ink transition-all"
+                    className="px-2.5 py-1 rounded-lg text-xs font-mono bg-surface/80 text-ink-muted border border-line hover:border-accent/60 hover:text-ink transition-all"
                   >
                     {skill}
                   </span>

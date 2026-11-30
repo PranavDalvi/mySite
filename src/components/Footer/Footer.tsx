@@ -14,7 +14,7 @@ export const Footer = () => {
   };
 
   return (
-    <footer className="w-full mt-20 pt-8 pb-10 border-t border-line/10 flex flex-col md:flex-row items-center justify-between gap-4 px-4 md:px-2 text-xs text-ink-subtle">
+    <footer className="w-full mt-20 pt-8 pb-10 border-t border-line flex flex-col md:flex-row items-center justify-between gap-4 px-4 md:px-2 text-xs text-ink-subtle">
       <div className="flex items-center gap-2">
         <span className="font-mono font-bold text-ink">PD</span>
         <span>•</span>
@@ -27,7 +27,7 @@ export const Footer = () => {
           href="https://www.linkedin.com/in/pranav-dalvi-03947a207"
           rel="noopener noreferrer"
           aria-label="Open LinkedIn profile in a new tab"
-          className="p-2.5 rounded-xl bg-surface border border-line/10 hover:border-accent/40 text-ink-muted hover:text-ink transition-all flex items-center justify-center min-w-[40px] min-h-[40px]"
+          className="p-2.5 rounded-xl bg-surface border border-line hover:border-accent/60 text-ink-muted hover:text-ink transition-all flex items-center justify-center min-w-[40px] min-h-[40px]"
         >
           <Linkedin size={18} />
         </a>
@@ -36,7 +36,7 @@ export const Footer = () => {
           href="https://github.com/PranavDalvi"
           rel="noopener noreferrer"
           aria-label="Open GitHub profile in a new tab"
-          className="p-2.5 rounded-xl bg-surface border border-line/10 hover:border-accent/40 text-ink-muted hover:text-ink transition-all flex items-center justify-center min-w-[40px] min-h-[40px]"
+          className="p-2.5 rounded-xl bg-surface border border-line hover:border-accent/60 text-ink-muted hover:text-ink transition-all flex items-center justify-center min-w-[40px] min-h-[40px]"
         >
           <Github size={18} />
         </a>
@@ -44,7 +44,7 @@ export const Footer = () => {
           href="#contact"
           onClick={handleContactClick}
           aria-label="Go to Contact form"
-          className="p-2.5 rounded-xl bg-surface border border-line/10 hover:border-accent/40 text-ink-muted hover:text-ink transition-all flex items-center justify-center min-w-[40px] min-h-[40px]"
+          className="p-2.5 rounded-xl bg-surface border border-line hover:border-accent/60 text-ink-muted hover:text-ink transition-all flex items-center justify-center min-w-[40px] min-h-[40px]"
         >
           <Mail size={18} />
         </a>

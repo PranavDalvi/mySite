@@ -16,7 +16,7 @@ const NotFound = () => {
 
   return (
     <main className="min-h-screen flex items-center justify-center px-4 py-20">
-      <div className="max-w-2xl w-full text-center rounded-2xl transperent-card p-8 md:p-12 border border-line-tint/30 shadow-[0_20px_45px_rgba(4,9,18,0.5)]">
+      <div className="max-w-2xl w-full text-center rounded-2xl transperent-card p-8 md:p-12 border border-line-tint">
         <div className="text-7xl md:text-9xl font-extrabold tracking-tight mb-4 bg-gradient-to-r from-accent-soft to-accent-secondary-soft bg-clip-text text-transparent">
           404
         </div>

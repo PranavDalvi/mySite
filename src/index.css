@@ -4,61 +4,57 @@
 
 @theme {
   /* =========================================================
-   * 1. Brand & Accent Colors (edit here to re-theme the site)
+   * Exact Palette: #f1f0ea, #e0ddcf, #2d232e, #474448, #534b52
+   * Light Mode (default): #f1f0ea bg, #e0ddcf cards, #2d232e main text, #474448 secondary text, #534b52 borders
    * ========================================================= */
-  --color-accent: #38bdf8;
-  --color-accent-hover: #7dd3fc;
-  --color-accent-soft: #7fd0ff;
-  --color-accent-secondary: #2dd4bf;
-  --color-accent-secondary-hover: #99f6e4;
-  --color-accent-secondary-soft: #9df7e0;
-  --color-accent-tertiary: #818cf8;
-  --color-accent-tertiary-soft: #bfa4ff;
-  --color-on-accent: #020617;
+  --color-accent: #2d232e;
+  --color-accent-hover: #474448;
+  --color-accent-soft: #2d232e;
+  --color-accent-secondary: #534b52;
+  --color-accent-secondary-hover: #474448;
+  --color-accent-secondary-soft: #474448;
+  --color-accent-tertiary: #474448;
+  --color-accent-tertiary-soft: #2d232e;
+  --color-on-accent: #f1f0ea;
 
-  /* =========================================================
-   * 2. Backgrounds & Surfaces
-   * ========================================================= */
-  --color-canvas: #06090e;
-  --color-canvas-mid: #0a0e17;
-  --color-surface: #0f172a;
-  --color-surface-deep: #020617;
-  --color-surface-panel: #0a1629;
-  --color-surface-tint: #082f49;
+  --color-canvas: #f1f0ea;
+  --color-canvas-mid: #f1f0ea;
+  --color-surface: #e0ddcf;
+  --color-surface-deep: #f1f0ea;
+  --color-surface-panel: #f1f0ea;
+  --color-surface-tint: #e0ddcf;
 
-  /* =========================================================
-   * 3. Text Hierarchy
-   * ========================================================= */
-  --color-ink: #f8fafc;
-  --color-ink-body: #e2e8f0;
-  --color-ink-muted: #cbd5e1;
-  --color-ink-subtle: #94a3b8;
-  --color-ink-faint: #64748b;
+  --color-ink: #2d232e;
+  --color-ink-body: #2d232e;
+  --color-ink-muted: #474448;
+  --color-ink-subtle: #474448;
+  --color-ink-faint: #534b52;
 
-  /* =========================================================
-   * 4. Borders & Status
-   * ========================================================= */
-  --color-line: #ffffff;
-  --color-line-tint: #91b6e8;
-  --color-success: #34d399;
-  --color-success-deep: #052e16;
-  --color-warning: #fbbf24;
+  --color-line: #534b52;
+  --color-line-tint: #534b52;
+  --color-success: #2d232e;
+  --color-success-deep: #e0ddcf;
+  --color-warning: #474448;
 }
 
 :root {
-  --surface-card-start: color-mix(in srgb, var(--color-surface) 75%, transparent);
-  --surface-card-end: color-mix(in srgb, var(--color-canvas-mid) 85%, transparent);
-  --line-subtle: color-mix(in srgb, var(--color-line) 8%, transparent);
-  --line-highlight: color-mix(in srgb, var(--color-line-tint) 24%, transparent);
-  --glow-primary: color-mix(in srgb, var(--color-accent) 12%, transparent);
-  --glow-secondary: color-mix(in srgb, var(--color-accent-secondary) 5%, transparent);
-  --glow-tertiary: color-mix(in srgb, var(--color-accent-tertiary) 7%, transparent);
-  --selection-bg: color-mix(in srgb, var(--color-accent) 28%, transparent);
+  --surface-card-start: #e0ddcf;
+  --surface-card-end: #e0ddcf;
+  --line-subtle: #534b52;
+  --line-highlight: #2d232e;
+  --glow-primary: color-mix(in srgb, #e0ddcf 45%, transparent);
+  --glow-secondary: color-mix(in srgb, #534b52 8%, transparent);
+  --glow-tertiary: color-mix(in srgb, #e0ddcf 35%, transparent);
+  --selection-bg: color-mix(in srgb, #534b52 25%, transparent);
+  --card-shadow:
+    0 10px 28px -10px color-mix(in srgb, #2d232e 16%, transparent);
+  --nav-float-shadow:
+    0 16px 36px color-mix(in srgb, #2d232e 18%, transparent);
 
   font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   line-height: 1.6;
   font-weight: 400;
-  color-scheme: dark;
+  color-scheme: light;
   color: var(--color-ink-body);
   background-color: var(--color-canvas);
 
@@ -66,6 +62,52 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme="dark"] {
+  --color-accent: #f1f0ea;
+  --color-accent-hover: #e0ddcf;
+  --color-accent-soft: #f1f0ea;
+  --color-accent-secondary: #e0ddcf;
+  --color-accent-secondary-hover: #f1f0ea;
+  --color-accent-secondary-soft: #e0ddcf;
+  --color-accent-tertiary: #e0ddcf;
+  --color-accent-tertiary-soft: #f1f0ea;
+  --color-on-accent: #2d232e;
+
+  --color-canvas: #2d232e;
+  --color-canvas-mid: #2d232e;
+  --color-surface: #474448;
+  --color-surface-deep: #2d232e;
+  --color-surface-panel: #2d232e;
+  --color-surface-tint: #474448;
+
+  --color-ink: #f1f0ea;
+  --color-ink-body: #f1f0ea;
+  --color-ink-muted: #e0ddcf;
+  --color-ink-subtle: #e0ddcf;
+  --color-ink-faint: #e0ddcf;
+
+  --color-line: #534b52;
+  --color-line-tint: #534b52;
+  --color-success: #f1f0ea;
+  --color-success-deep: #534b52;
+  --color-warning: #e0ddcf;
+
+  --surface-card-start: #474448;
+  --surface-card-end: #474448;
+  --line-subtle: #534b52;
+  --line-highlight: #e0ddcf;
+  --glow-primary: color-mix(in srgb, #534b52 30%, transparent);
+  --glow-secondary: color-mix(in srgb, #474448 28%, transparent);
+  --glow-tertiary: color-mix(in srgb, #e0ddcf 8%, transparent);
+  --selection-bg: color-mix(in srgb, #e0ddcf 28%, transparent);
+  --card-shadow:
+    0 10px 30px -10px color-mix(in srgb, #2d232e 85%, transparent);
+  --nav-float-shadow:
+    0 20px 50px color-mix(in srgb, #2d232e 85%, transparent);
+
+  color-scheme: dark;
 }
 
 body {
@@ -106,10 +148,7 @@ h3,
 .transparent-card {
   background: linear-gradient(170deg, var(--surface-card-start) 0%, var(--surface-card-end) 100%);
   border: 1px solid var(--line-subtle);
-  box-shadow:
-    0 1px 2px 0 rgba(0, 0, 0, 0.4),
-    0 10px 30px -10px color-mix(in srgb, var(--color-surface-deep) 70%, transparent),
-    inset 0 1px 0 0 color-mix(in srgb, var(--color-line) 6%, transparent);
+  box-shadow: var(--card-shadow);
   backdrop-filter: blur(12px);
 }
 
@@ -132,9 +171,7 @@ h3,
 .nav-wrapper.floaty {
   margin: 0.6rem;
   backdrop-filter: blur(16px);
-  box-shadow:
-    0 20px 50px rgba(0, 0, 0, 0.7),
-    inset 0 1px 0 0 color-mix(in srgb, var(--color-line) 8%, transparent);
+  box-shadow: var(--nav-float-shadow);
   transform: translateY(0);
 }
 

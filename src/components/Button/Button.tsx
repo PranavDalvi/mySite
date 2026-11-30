@@ -21,9 +21,9 @@ const Button = ({
     primary:
       "bg-gradient-to-r from-accent to-accent-secondary hover:from-accent-hover hover:to-accent-secondary-hover text-on-accent font-semibold shadow-md hover:shadow-lg active:scale-[0.98]",
     secondary:
-      "bg-surface/90 text-ink-body border border-line/10 hover:bg-surface hover:border-accent/30 hover:text-ink shadow-sm active:scale-[0.98]",
+      "bg-surface/90 text-ink-body border border-line hover:bg-surface hover:border-accent/50 hover:text-ink shadow-sm active:scale-[0.98]",
     outline:
-      "bg-transparent text-ink-muted border border-line/10 hover:bg-line/5 hover:border-line/20 hover:text-ink active:scale-[0.98]",
+      "bg-transparent text-ink-muted border border-line hover:bg-line/20 hover:border-accent/50 hover:text-ink active:scale-[0.98]",
   };
 
   return (

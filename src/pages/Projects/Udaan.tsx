@@ -36,7 +36,7 @@ const Udaan: React.FC = () => {
       <main className="flex-1 max-w-4xl mx-auto px-4 py-8 md:py-12 space-y-10 leading-relaxed">
         {/* Header / Hero */}
         <section className="text-center space-y-4">
-          <span className="inline-flex px-3.5 py-1 rounded-full border border-line-tint/35 bg-surface-tint/60 text-xs uppercase tracking-[0.16em] text-accent-soft">
+          <span className="inline-flex px-3.5 py-1 rounded-full border border-line-tint bg-surface-tint/60 text-xs uppercase tracking-[0.16em] text-accent-soft">
             IIT Bombay &bull; Backend Developer Internship
           </span>
           <h1 className="display-face text-3xl md:text-5xl font-bold text-ink leading-tight">
@@ -62,7 +62,7 @@ const Udaan: React.FC = () => {
         </section>
 
         {/* Hero Image */}
-        <div className="rounded-2xl overflow-hidden border border-line-tint/30 shadow-[0_20px_45px_rgba(4,9,18,0.5)]">
+        <div className="rounded-2xl overflow-hidden border border-line-tint shadow-xl">
           <img
             src={img1}
             alt="IIT Bombay Campus"
@@ -71,9 +71,9 @@ const Udaan: React.FC = () => {
         </div>
 
         {/* Abstract & Overview */}
-        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint/25 shadow-[0_16px_34px_rgba(2,9,20,0.4)] space-y-4">
+        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint space-y-4">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint/25">
+            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint">
               <BookOpen className="w-6 h-6 text-accent-soft" />
             </div>
             <h2 className="display-face text-2xl font-bold text-ink">Project Overview & Abstract</h2>
@@ -82,13 +82,13 @@ const Udaan: React.FC = () => {
             Project Udaan is a flagship initiative at <strong className="text-ink">IIT Bombay</strong> focused on democratizing education by translating higher-education engineering textbooks, academic literature, and official circulars from English into Indian languages.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
-            <div className="p-4 rounded-xl bg-surface-panel/60 border border-line-tint/20 space-y-1.5">
+            <div className="p-4 rounded-xl bg-surface-panel/60 border border-line-tint space-y-1.5">
               <h3 className="font-semibold text-accent-soft text-base">LEAP OCR Pipeline</h3>
               <p className="text-ink-muted text-xs md:text-sm">
                 Advanced Optical Character Recognition engine capable of extracting typography, layout structures, math formulae, and embedded figures across Indian scripts.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-surface-panel/60 border border-line-tint/20 space-y-1.5">
+            <div className="p-4 rounded-xl bg-surface-panel/60 border border-line-tint space-y-1.5">
               <h3 className="font-semibold text-accent-secondary-soft text-base">Multilingual Translation Engine</h3>
               <p className="text-ink-muted text-xs md:text-sm">
                 Domain-specialized neural machine translation models paired with a proprietary post-editing tool for subject matter expert validation.
@@ -98,9 +98,9 @@ const Udaan: React.FC = () => {
         </section>
 
         {/* Key Responsibilities */}
-        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint/25 shadow-[0_16px_34px_rgba(2,9,20,0.4)] space-y-6">
+        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint space-y-6">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint/25">
+            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint">
               <Layers className="w-6 h-6 text-accent-secondary-soft" />
             </div>
             <h2 className="display-face text-2xl font-bold text-ink">Key Responsibilities & Engineering Contributions</h2>
@@ -123,22 +123,22 @@ const Udaan: React.FC = () => {
         </section>
 
         {/* Skills & Takeaways */}
-        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint/25 shadow-[0_16px_34px_rgba(2,9,20,0.4)] space-y-6">
+        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint space-y-6">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint/25">
+            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint">
               <Cpu className="w-6 h-6 text-accent-tertiary-soft" />
             </div>
             <h2 className="display-face text-2xl font-bold text-ink">Skills & Learnings</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="p-5 rounded-xl bg-surface-panel/60 border border-line-tint/20 space-y-2">
+            <div className="p-5 rounded-xl bg-surface-panel/60 border border-line-tint space-y-2">
               <h3 className="font-semibold text-accent-soft">Technical Mastery</h3>
               <p className="text-ink-muted text-xs md:text-sm">
                 Deep hands-on experience in backend distributed pipeline architecture, server administration, OpenCV image processing, and high-volume data handling.
               </p>
             </div>
-            <div className="p-5 rounded-xl bg-surface-panel/60 border border-line-tint/20 space-y-2">
+            <div className="p-5 rounded-xl bg-surface-panel/60 border border-line-tint space-y-2">
               <h3 className="font-semibold text-accent-secondary-soft">Collaboration & Outreach</h3>
               <p className="text-ink-muted text-xs md:text-sm">
                 Worked closely with professors, research scholars, and linguists. Demonstrated Project Udaan's capabilities to students and faculty at TechFest 2024.
@@ -148,9 +148,9 @@ const Udaan: React.FC = () => {
         </section>
 
         {/* Acknowledgements & Links */}
-        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint/25 shadow-[0_16px_34px_rgba(2,9,20,0.4)] space-y-4">
+        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint space-y-4">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint/25">
+            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint">
               <HeartHandshake className="w-6 h-6 text-accent-secondary-soft" />
             </div>
             <h2 className="display-face text-2xl font-bold text-ink">Acknowledgements & Related Coverage</h2>
@@ -164,7 +164,7 @@ const Udaan: React.FC = () => {
               href="https://udaanproject.org/"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-accent-soft to-accent-secondary-soft text-on-accent font-semibold shadow-[0_8px_20px_rgba(32,118,176,0.35)] hover:translate-y-[-1px] transition-transform text-sm"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-accent-soft to-accent-secondary-soft text-on-accent font-semibold shadow-md hover:translate-y-[-1px] transition-transform text-sm"
             >
               <ExternalLink size={16} /> Official Udaan Website
             </a>
@@ -172,7 +172,7 @@ const Udaan: React.FC = () => {
               href="https://www.linkedin.com/feed/update/urn:li:activity:7146041201681494017/"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl transperent-card text-accent-soft hover:text-ink border border-line-tint/30 hover:border-line-tint/60 font-semibold transition-all text-sm"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl transperent-card text-accent-soft hover:text-ink border border-line-tint hover:border-accent font-semibold transition-all text-sm"
             >
               <Award size={16} /> View Techfest Showcase on LinkedIn
             </a>

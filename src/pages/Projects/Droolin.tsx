@@ -34,7 +34,7 @@ const Droolin: React.FC = () => {
       <main className="flex-1 max-w-4xl mx-auto px-4 py-8 md:py-12 space-y-10 leading-relaxed">
         {/* Header / Hero */}
         <section className="text-center space-y-4">
-          <span className="inline-flex px-3.5 py-1 rounded-full border border-line-tint/35 bg-surface-tint/60 text-xs uppercase tracking-[0.16em] text-accent-soft">
+          <span className="inline-flex px-3.5 py-1 rounded-full border border-line-tint bg-surface-tint/60 text-xs uppercase tracking-[0.16em] text-accent-soft">
             Excellitude Pvt Ltd &bull; Next.js Developer
           </span>
           <h1 className="display-face text-3xl md:text-5xl font-bold text-ink leading-tight">
@@ -60,7 +60,7 @@ const Droolin: React.FC = () => {
         </section>
 
         {/* Hero Image */}
-        <div className="rounded-2xl overflow-hidden border border-line-tint/30 shadow-[0_20px_45px_rgba(4,9,18,0.5)]">
+        <div className="rounded-2xl overflow-hidden border border-line-tint shadow-xl">
           <img
             src={droolinImage}
             alt="Droolin Platform Preview"
@@ -71,9 +71,9 @@ const Droolin: React.FC = () => {
         </div>
 
         {/* Overview & Abstract */}
-        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint/25 shadow-[0_16px_34px_rgba(2,9,20,0.4)] space-y-4">
+        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint space-y-4">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint/25">
+            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint">
               <Utensils className="w-6 h-6 text-accent-soft" />
             </div>
             <h2 className="display-face text-2xl font-bold text-ink">Project Overview & Abstract</h2>
@@ -82,7 +82,7 @@ const Droolin: React.FC = () => {
             Developed at <strong className="text-ink">Excellitude Pvt Ltd</strong>, Droolin bridges the gap between physical restaurant dining and digital intelligence. Rather than offering a plain PDF or generic QR menu, Droolin provides an interactive menu experience that captures granular visitor engagement metrics, helping managers understand diner interest, optimize high-margin dishes, and personalize restaurant themes.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
-            <div className="p-4 rounded-xl bg-surface-panel/60 border border-line-tint/20 space-y-1.5">
+            <div className="p-4 rounded-xl bg-surface-panel/60 border border-line-tint space-y-1.5">
               <div className="flex items-center gap-2">
                 <BarChart3 className="w-4 h-4 text-accent-soft" />
                 <h3 className="font-semibold text-accent-soft text-base">Menu Intelligence Dashboard</h3>
@@ -91,7 +91,7 @@ const Droolin: React.FC = () => {
                 Real-time visibility into dish view counts, dwell times, and order intent to identify trending items and optimize menu layouts.
               </p>
             </div>
-            <div className="p-4 rounded-xl bg-surface-panel/60 border border-line-tint/20 space-y-1.5">
+            <div className="p-4 rounded-xl bg-surface-panel/60 border border-line-tint space-y-1.5">
               <div className="flex items-center gap-2">
                 <Fingerprint className="w-4 h-4 text-accent-secondary-soft" />
                 <h3 className="font-semibold text-accent-secondary-soft text-base">Anonymous Guest Tracking</h3>
@@ -104,9 +104,9 @@ const Droolin: React.FC = () => {
         </section>
 
         {/* Key Engineering Responsibilities */}
-        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint/25 shadow-[0_16px_34px_rgba(2,9,20,0.4)] space-y-6">
+        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint space-y-6">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint/25">
+            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint">
               <Layers className="w-6 h-6 text-accent-secondary-soft" />
             </div>
             <h2 className="display-face text-2xl font-bold text-ink">Key Responsibilities & Engineering Contributions</h2>
@@ -130,16 +130,16 @@ const Droolin: React.FC = () => {
         </section>
 
         {/* Key Technical Features */}
-        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint/25 shadow-[0_16px_34px_rgba(2,9,20,0.4)] space-y-6">
+        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint space-y-6">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint/25">
+            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint">
               <Sparkles className="w-6 h-6 text-accent-tertiary-soft" />
             </div>
             <h2 className="display-face text-2xl font-bold text-ink">Key System Capabilities</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="p-5 rounded-xl bg-surface-panel/60 border border-line-tint/20 space-y-2">
+            <div className="p-5 rounded-xl bg-surface-panel/60 border border-line-tint space-y-2">
               <div className="flex items-center gap-2">
                 <Sparkles className="w-5 h-5 text-accent-soft" />
                 <h3 className="font-semibold text-accent-soft">Theme Customization Engine</h3>
@@ -148,7 +148,7 @@ const Droolin: React.FC = () => {
                 Dynamic CSS variable injection enabling each restaurant partner to create white-label branding, customized food category layouts, and high-fidelity visuals.
               </p>
             </div>
-            <div className="p-5 rounded-xl bg-surface-panel/60 border border-line-tint/20 space-y-2">
+            <div className="p-5 rounded-xl bg-surface-panel/60 border border-line-tint space-y-2">
               <div className="flex items-center gap-2">
                 <Server className="w-5 h-5 text-accent-secondary-soft" />
                 <h3 className="font-semibold text-accent-secondary-soft">AWS & NGINX Infrastructure</h3>
@@ -161,9 +161,9 @@ const Droolin: React.FC = () => {
         </section>
 
         {/* Deployment / Offline Note */}
-        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint/25 shadow-[0_16px_34px_rgba(2,9,20,0.4)] space-y-4">
+        <section className="transperent-card p-6 md:p-8 rounded-2xl border border-line-tint space-y-4">
           <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint/25">
+            <div className="p-2.5 rounded-xl bg-surface-tint/65 border border-line-tint">
               <Info className="w-6 h-6 text-accent-secondary-soft" />
             </div>
             <h2 className="display-face text-2xl font-bold text-ink">Project Status & Deployment Details</h2>
