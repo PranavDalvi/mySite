@@ -12,10 +12,10 @@ const Experience = () => {
         title="Experience & Track Record"
       />
       <div className="text-center mb-10 md:mb-12">
-        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight">
+        <h2 className="text-2xl md:text-4xl font-extrabold text-ink tracking-tight">
           Professional Work Experience
         </h2>
-        <p className="text-sm md:text-base text-slate-400 max-w-xl mx-auto mt-2">
+        <p className="text-sm md:text-base text-ink-subtle max-w-xl mx-auto mt-2">
           Engineering roles at premier research institutes and fast-scaling product startups.
         </p>
       </div>

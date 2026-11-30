@@ -3,13 +3,11 @@ import type { BatchProps } from "../../types/BatchProps";
 const Batch = ({
   title,
   icon: Icon,
-  backgroundColor = "#38bdf8",
-  version = "latest",
+  backgroundColor = "var(--color-accent)",
 }: BatchProps) => {
   return (
     <div
-      className="inline-flex items-center gap-1.5 rounded-md py-0.5 px-2 text-[11px] font-mono bg-slate-900/90 text-slate-300 border border-white/10 hover:border-sky-400/30 hover:text-white transition-all duration-150"
-      title={version}
+      className="inline-flex items-center gap-1.5 rounded-md py-0.5 px-2 text-[11px] font-mono bg-surface/90 text-ink-muted border border-line/10 hover:border-accent/30 hover:text-ink transition-all duration-150"
     >
       {Icon ? (
         <span

@@ -2,27 +2,65 @@
 
 @import "tailwindcss";
 
+@theme {
+  /* =========================================================
+   * 1. Brand & Accent Colors (edit here to re-theme the site)
+   * ========================================================= */
+  --color-accent: #38bdf8;
+  --color-accent-hover: #7dd3fc;
+  --color-accent-soft: #7fd0ff;
+  --color-accent-secondary: #2dd4bf;
+  --color-accent-secondary-hover: #99f6e4;
+  --color-accent-secondary-soft: #9df7e0;
+  --color-accent-tertiary: #818cf8;
+  --color-accent-tertiary-soft: #bfa4ff;
+  --color-on-accent: #020617;
+
+  /* =========================================================
+   * 2. Backgrounds & Surfaces
+   * ========================================================= */
+  --color-canvas: #06090e;
+  --color-canvas-mid: #0a0e17;
+  --color-surface: #0f172a;
+  --color-surface-deep: #020617;
+  --color-surface-panel: #0a1629;
+  --color-surface-tint: #082f49;
+
+  /* =========================================================
+   * 3. Text Hierarchy
+   * ========================================================= */
+  --color-ink: #f8fafc;
+  --color-ink-body: #e2e8f0;
+  --color-ink-muted: #cbd5e1;
+  --color-ink-subtle: #94a3b8;
+  --color-ink-faint: #64748b;
+
+  /* =========================================================
+   * 4. Borders & Status
+   * ========================================================= */
+  --color-line: #ffffff;
+  --color-line-tint: #91b6e8;
+  --color-success: #34d399;
+  --color-success-deep: #052e16;
+  --color-warning: #fbbf24;
+}
+
 :root {
-  --bg-950: #06090e;
-  --bg-900: #0a0e17;
-  --bg-850: #0e1422;
-  --surface-800: rgba(14, 21, 36, 0.78);
-  --surface-700: rgba(20, 31, 52, 0.65);
-  --line-subtle: rgba(255, 255, 255, 0.08);
-  --line-highlight: rgba(148, 197, 255, 0.22);
-  --text-100: #f8fafc;
-  --text-200: #e2e8f0;
-  --text-400: #94a3b8;
-  --accent-blue: #38bdf8;
-  --accent-cyan: #2dd4bf;
-  --accent-indigo: #818cf8;
+  --surface-card-start: color-mix(in srgb, var(--color-surface) 75%, transparent);
+  --surface-card-end: color-mix(in srgb, var(--color-canvas-mid) 85%, transparent);
+  --line-subtle: color-mix(in srgb, var(--color-line) 8%, transparent);
+  --line-highlight: color-mix(in srgb, var(--color-line-tint) 24%, transparent);
+  --glow-primary: color-mix(in srgb, var(--color-accent) 12%, transparent);
+  --glow-secondary: color-mix(in srgb, var(--color-accent-secondary) 5%, transparent);
+  --glow-tertiary: color-mix(in srgb, var(--color-accent-tertiary) 7%, transparent);
+  --selection-bg: color-mix(in srgb, var(--color-accent) 28%, transparent);
 
   font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   line-height: 1.6;
   font-weight: 400;
   color-scheme: dark;
-  color: var(--text-200);
-  background-color: var(--bg-950);
+  color: var(--color-ink-body);
+  background-color: var(--color-canvas);
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -32,12 +70,12 @@
 
 body {
   min-height: 100vh;
-  background-color: var(--bg-950);
-  background-image: 
-    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(56, 189, 248, 0.12), transparent),
-    radial-gradient(circle at 90% 20%, rgba(99, 102, 241, 0.07), transparent 40%),
-    radial-gradient(circle at 10% 80%, rgba(45, 212, 191, 0.05), transparent 40%),
-    linear-gradient(180deg, #070a10 0%, #0a0e17 50%, #06090e 100%);
+  background-color: var(--color-canvas);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, var(--glow-primary), transparent),
+    radial-gradient(circle at 90% 20%, var(--glow-tertiary), transparent 40%),
+    radial-gradient(circle at 10% 80%, var(--glow-secondary), transparent 40%),
+    linear-gradient(180deg, var(--color-canvas) 0%, var(--color-canvas-mid) 50%, var(--color-canvas) 100%);
   background-attachment: fixed;
 }
 
@@ -60,24 +98,24 @@ h3,
 }
 
 ::selection {
-  background-color: rgba(56, 189, 248, 0.28);
-  color: #ffffff;
+  background-color: var(--selection-bg);
+  color: var(--color-ink);
 }
 
 .transperent-card,
 .transparent-card {
-  background: linear-gradient(170deg, rgba(15, 23, 42, 0.75) 0%, rgba(10, 15, 29, 0.85) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 
+  background: linear-gradient(170deg, var(--surface-card-start) 0%, var(--surface-card-end) 100%);
+  border: 1px solid var(--line-subtle);
+  box-shadow:
     0 1px 2px 0 rgba(0, 0, 0, 0.4),
-    0 10px 30px -10px rgba(2, 6, 23, 0.7),
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.06);
+    0 10px 30px -10px color-mix(in srgb, var(--color-surface-deep) 70%, transparent),
+    inset 0 1px 0 0 color-mix(in srgb, var(--color-line) 6%, transparent);
   backdrop-filter: blur(12px);
 }
 
 .transperent-card:hover,
 .transparent-card:hover {
-  border-color: rgba(148, 197, 255, 0.22);
+  border-color: var(--line-highlight);
 }
 
 /* Navbar transition styles */
@@ -94,7 +132,9 @@ h3,
 .nav-wrapper.floaty {
   margin: 0.6rem;
   backdrop-filter: blur(16px);
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7), inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 0 color-mix(in srgb, var(--color-line) 8%, transparent);
   transform: translateY(0);
 }
 

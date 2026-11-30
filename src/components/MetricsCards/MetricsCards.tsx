@@ -10,28 +10,28 @@ const MetricsCards = () => {
           value="<200ms"
           label="P95 Alert Latency"
           description="Real-time WebSocket event streaming replacing REST polling under load."
-          icon={<Zap size={18} className="text-sky-400" />}
+          icon={<Zap size={18} className="text-accent" />}
         />
         <Cards
           tag="CONCURRENCY"
           value="1,000+"
           label="Tasks Benchmarked"
           description="Scalable background jobs orchestrated via Celery & verified with Locust."
-          icon={<Layers size={18} className="text-indigo-400" />}
+          icon={<Layers size={18} className="text-accent-tertiary" />}
         />
         <Cards
           tag="RELIABILITY"
           value="95%+"
           label="Pipeline Success"
           description="Automated multilingual OCR translation for PDF/DOCX/PPTX/XLSX at IITB."
-          icon={<ShieldCheck size={18} className="text-emerald-400" />}
+          icon={<ShieldCheck size={18} className="text-success" />}
         />
         <Cards
           tag="RESEARCH"
           value="1 Paper"
           label="TVCR 2025 Publication"
           description="Peer-reviewed research on CNN binary malware visualization in Dvimaya (DOI indexed)."
-          icon={<BookOpen size={18} className="text-amber-400" />}
+          icon={<BookOpen size={18} className="text-warning" />}
         />
       </div>
     </div>

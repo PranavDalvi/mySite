@@ -3,8 +3,6 @@ import type { Experience } from "../types/experience";
 export const experiences: Experience[] = [
   {
     company: "IIT Bombay",
-    logo: "/logos/iitbombay.svg",
-    accent: ["#00a8e8", "#055a8c"],
     projectName: "Kalanjiyam & LLM Pipeline",
     role: "Sr. Project Technical Assistant",
     location: "Powai, Mumbai",
@@ -17,8 +15,6 @@ export const experiences: Experience[] = [
   },
   {
     company: "Excellitude Pvt Ltd",
-    logo: "/logos/excellitude.svg",
-    accent: ["#9b5cf5", "#5a85f5"],
     projectName: "InLuna & Droolin",
     role: "Full Stack Developer",
     location: "Remote",
@@ -32,8 +28,6 @@ export const experiences: Experience[] = [
   },
   {
     company: "IIT Bombay",
-    logo: "/logos/iitbombay.svg",
-    accent: ["#00c9a7", "#0081a7"],
     projectName: "Project Udaan",
     role: "Backend Developer (Intern)",
     dateRange: "August 2023 – January 2024",

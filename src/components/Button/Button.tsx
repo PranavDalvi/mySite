@@ -15,15 +15,15 @@ const Button = ({
   ...props
 }: ButtonProps) => {
   const baseStyles =
-    "px-4 py-2.5 rounded-xl font-semibold transition-all duration-200 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed text-sm inline-flex items-center justify-center";
+    "px-4 py-2.5 rounded-xl font-semibold transition-all duration-200 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed text-sm inline-flex flex-row gap-2 items-center justify-center";
 
   const variantStyles = {
     primary:
-      "bg-gradient-to-r from-sky-400 to-teal-300 hover:from-sky-300 hover:to-teal-200 text-slate-950 font-semibold shadow-md hover:shadow-lg active:scale-[0.98]",
+      "bg-gradient-to-r from-accent to-accent-secondary hover:from-accent-hover hover:to-accent-secondary-hover text-on-accent font-semibold shadow-md hover:shadow-lg active:scale-[0.98]",
     secondary:
-      "bg-slate-900/90 text-slate-200 border border-white/10 hover:bg-slate-800 hover:border-sky-500/30 hover:text-white shadow-sm active:scale-[0.98]",
+      "bg-surface/90 text-ink-body border border-line/10 hover:bg-surface hover:border-accent/30 hover:text-ink shadow-sm active:scale-[0.98]",
     outline:
-      "bg-transparent text-slate-300 border border-white/10 hover:bg-white/5 hover:border-white/20 hover:text-white active:scale-[0.98]",
+      "bg-transparent text-ink-muted border border-line/10 hover:bg-line/5 hover:border-line/20 hover:text-ink active:scale-[0.98]",
   };
 
   return (
@@ -33,9 +33,7 @@ const Button = ({
       onClick={onClick}
       {...props}
     >
-      <div className="flex flex-row gap-2 items-center justify-center">
-        {children}
-      </div>
+      {children}
     </button>
   );
 };

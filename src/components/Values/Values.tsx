@@ -6,21 +6,21 @@ const Values = () => {
   const principlesData = [
     {
       tag: "SYSTEM DESIGN",
-      icon: <Radio className="w-6 h-6 text-sky-400" />,
+      icon: <Radio className="w-6 h-6 text-accent" />,
       title: "Low-Latency & Event-Driven",
       description:
         "Designing real-time WebSocket pipelines, Redis/Celery background task orchestration, and server-side pagination to sustain high-throughput telemetry with <200ms P95 latencies.",
     },
     {
       tag: "AI & ML SYSTEMS",
-      icon: <Cpu className="w-6 h-6 text-indigo-400" />,
+      icon: <Cpu className="w-6 h-6 text-accent-tertiary" />,
       title: "Dynamic LLM Orchestration",
       description:
         "Architecting dynamic model loading/unloading with vLLM, IndicTrans2, and Gemma to maximize GPU memory efficiency and enable concurrent multilingual workloads.",
     },
     {
       tag: "INFRASTRUCTURE & RELIABILITY",
-      icon: <Server className="w-6 h-6 text-emerald-400" />,
+      icon: <Server className="w-6 h-6 text-success" />,
       title: "Production Resilience & DevOps",
       description:
         "Standardizing AWS EC2 + NGINX environments, automated document parsing pipelines with 95%+ uptime, and continuous load benchmarking via Locust.",
@@ -35,10 +35,10 @@ const Values = () => {
         title="Architecture & Philosophy"
       />
       <div className="text-center mb-8 md:mb-10">
-        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight">
+        <h2 className="text-2xl md:text-4xl font-extrabold text-ink tracking-tight">
           Engineering Principles
         </h2>
-        <p className="text-sm md:text-base text-slate-400 max-w-xl mx-auto mt-2">
+        <p className="text-sm md:text-base text-ink-subtle max-w-xl mx-auto mt-2">
           How I approach system scalability, AI inference orchestration, and cloud reliability.
         </p>
       </div>

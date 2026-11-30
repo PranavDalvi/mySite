@@ -4,9 +4,5 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   base: "/",
-  server: {
-    // Allow ngrok host for local development tunnels
-    allowedHosts: ["afb92d2d2269.ngrok-free.app"],
-  },
   plugins: [react(), tailwindcss()],
 });

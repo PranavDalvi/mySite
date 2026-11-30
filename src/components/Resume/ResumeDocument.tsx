@@ -1,32 +1,15 @@
 import React from "react";
 import { resumeProfile, experiences } from "../../data/resumeData";
 import { ExternalLink, Mail, MapPin, Globe, Linkedin, Github } from "lucide-react";
+import { renderFormattedText } from "../../utils/formatText";
 
-interface ResumeDocumentProps {
-  forPrint?: boolean;
-}
+const STRONG_CLASS = "font-semibold text-gray-900";
 
-const renderFormattedText = (text: string) => {
-  const parts = text.split(/(\*\*.*?\*\*)/g);
-  return parts.map((part, i) => {
-    if (part.startsWith("**") && part.endsWith("**")) {
-      return (
-        <strong key={i} className="font-semibold text-gray-900">
-          {part.slice(2, -2)}
-        </strong>
-      );
-    }
-    return part;
-  });
-};
-
-export const ResumeDocument: React.FC<ResumeDocumentProps> = ({ forPrint = false }) => {
+export const ResumeDocument: React.FC = () => {
   return (
     <div
       id="printable-resume"
-      className={`bg-white text-[#1a202c] font-sans leading-normal selection:bg-blue-100 ${
-        forPrint ? "w-full p-0" : "max-w-[850px] mx-auto p-4 sm:p-8 md:p-12 shadow-2xl rounded-xl border border-gray-200"
-      }`}
+      className="bg-white text-[#1a202c] font-sans leading-normal selection:bg-blue-100 max-w-[850px] mx-auto p-4 sm:p-8 md:p-12 shadow-2xl rounded-xl border border-gray-200"
       style={{
         fontFamily: "'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
       }}
@@ -127,7 +110,7 @@ export const ResumeDocument: React.FC<ResumeDocumentProps> = ({ forPrint = false
 
               <ul className="list-disc ml-4 space-y-1 text-xs text-gray-700 leading-relaxed">
                 {exp.responsibilities.map((resp, rIdx) => (
-                  <li key={rIdx}>{renderFormattedText(resp)}</li>
+                  <li key={rIdx}>{renderFormattedText(resp, STRONG_CLASS)}</li>
                 ))}
               </ul>
             </div>
@@ -141,53 +124,46 @@ export const ResumeDocument: React.FC<ResumeDocumentProps> = ({ forPrint = false
           Projects & Research
         </h2>
         <div className="space-y-3.5">
-          {/* Dvimaya Research Project */}
-          <div className="space-y-1">
-            <div className="flex flex-col sm:flex-row sm:items-baseline justify-between">
-              <div>
-                <span className="font-bold text-sm text-gray-900">
-                  Dvimaya &mdash; ML-Powered Malware Detection System
-                </span>
+          {resumeProfile.projects.map((proj) => (
+            <div key={proj.title} className="space-y-1">
+              <div className="flex flex-col sm:flex-row sm:items-baseline justify-between">
+                <div>
+                  <span className="font-bold text-sm text-gray-900">{proj.title}</span>
+                </div>
+                <span className="text-xs text-gray-600 font-semibold sm:text-right">{proj.dateRange}</span>
               </div>
-              <span className="text-xs text-gray-600 font-semibold sm:text-right">October 2024 – May 2025</span>
+              {(proj.paperUrl || proj.githubUrl) && (
+                <div className="flex flex-wrap gap-x-3 text-[11px] text-blue-700 font-medium pb-0.5">
+                  {proj.paperUrl && (
+                    <a
+                      href={proj.paperUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:underline inline-flex items-center gap-0.5"
+                    >
+                      Paper: {proj.paperLabel ?? proj.paperUrl} <ExternalLink size={10} />
+                    </a>
+                  )}
+                  {proj.paperUrl && proj.githubUrl && <span>&bull;</span>}
+                  {proj.githubUrl && (
+                    <a
+                      href={proj.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="hover:underline inline-flex items-center gap-0.5"
+                    >
+                      GitHub: {proj.githubLabel ?? proj.githubUrl} <ExternalLink size={10} />
+                    </a>
+                  )}
+                </div>
+              )}
+              <ul className="list-disc ml-4 space-y-1 text-xs text-gray-700 leading-relaxed">
+                {proj.highlights.map((item, idx) => (
+                  <li key={idx}>{renderFormattedText(item, STRONG_CLASS)}</li>
+                ))}
+              </ul>
             </div>
-            <div className="flex flex-wrap gap-x-3 text-[11px] text-blue-700 font-medium pb-0.5">
-              <a
-                href="https://doi.org/10.53032/tvcr/2025.v7n2.45"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:underline inline-flex items-center gap-0.5"
-              >
-                Paper: doi.org/10.53032/tvcr/2025.v7n2.45 <ExternalLink size={10} />
-              </a>
-              <span>&bull;</span>
-              <a
-                href="https://github.com/PranavDalvi/Dvimaya-App"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:underline inline-flex items-center gap-0.5"
-              >
-                GitHub: github.com/PranavDalvi/Dvimaya-App <ExternalLink size={10} />
-              </a>
-            </div>
-            <ul className="list-disc ml-4 space-y-1 text-xs text-gray-700 leading-relaxed">
-              <li>
-                {renderFormattedText(
-                  "Built an end-to-end Python-based malware detection system, converting **executable binaries into structured representations** and engineering feature extraction pipelines with **CNN models achieving ~84% classification accuracy** across benign and malicious samples."
-                )}
-              </li>
-              <li>
-                {renderFormattedText(
-                  "Integrated trained ML models into a Python application for **real-time inference and prediction**, with focus on reproducibility, evaluation, and failure analysis."
-                )}
-              </li>
-              <li>
-                {renderFormattedText(
-                  "Published research in **The Voice of Creative Research (2025)** and awarded **3rd place in an inter-college research paper presentation**."
-                )}
-              </li>
-            </ul>
-          </div>
+          ))}
         </div>
       </section>
 

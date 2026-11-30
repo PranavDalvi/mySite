@@ -1,19 +1,15 @@
-import React, { useState } from "react";
+import type { FormEvent } from "react";
 import { ArrowRight, Mail, Check, Copy } from "lucide-react";
 import { NewSectionTitle } from "../NewSectionTitle/NewSectionTitle";
 import cimage from "../../assets/contactForm/image 188.png";
+import { useCopyEmail } from "../../hooks/useCopyEmail";
+import { resumeProfile } from "../../data/resumeData";
 
 export const ContactForm = () => {
-  const recipient = "pranav.dalvi932@gmail.com";
-  const [copied, setCopied] = useState(false);
+  const recipient = resumeProfile.email;
+  const { copied, copyEmail } = useCopyEmail(recipient);
 
-  const copyEmail = () => {
-    navigator.clipboard.writeText(recipient);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
-  };
-
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const form = e.currentTarget;
     const fd = new FormData(form);
@@ -33,10 +29,10 @@ export const ContactForm = () => {
   };
 
   const fieldLabelClass =
-    "block text-slate-200 font-medium mb-1.5 text-xs uppercase tracking-wider font-mono";
+    "block text-ink-body font-medium mb-1.5 text-xs uppercase tracking-wider font-mono";
 
   const fieldClass =
-    "w-full p-3 bg-slate-950/80 text-white rounded-xl border border-white/10 placeholder:text-slate-500 focus:outline-none focus:border-sky-400/60 focus:ring-1 focus:ring-sky-400/40 transition-all text-sm";
+    "w-full p-3 bg-surface-deep/80 text-ink rounded-xl border border-line/10 placeholder:text-ink-faint focus:outline-none focus:border-accent/60 focus:ring-1 focus:ring-accent/40 transition-all text-sm";
 
   return (
     <div className="mt-14 md:mt-24">
@@ -47,20 +43,20 @@ export const ContactForm = () => {
       />
 
       <div className="text-center mb-10 md:mb-12">
-        <h2 className="text-2xl md:text-4xl font-extrabold text-white tracking-tight">
+        <h2 className="text-2xl md:text-4xl font-extrabold text-ink tracking-tight">
           Let's Build Something High-Impact
         </h2>
-        <p className="text-sm md:text-base text-slate-400 max-w-xl mx-auto mt-2">
+        <p className="text-sm md:text-base text-ink-subtle max-w-xl mx-auto mt-2">
           Available for engineering roles, technical collaboration, and system consulting.
         </p>
       </div>
 
       <div className="flex flex-col-reverse md:flex-row gap-6 items-stretch justify-center px-4 md:px-0 max-w-4xl mx-auto">
-        <div className="w-full md:w-3/5 flex flex-col transperent-card p-6 md:p-8 rounded-2xl border border-white/10 shadow-xl">
+        <div className="w-full md:w-3/5 flex flex-col transperent-card p-6 md:p-8 rounded-2xl border border-line/10 shadow-xl">
           <form onSubmit={handleSubmit} className="flex flex-col flex-1">
             <div className="mb-4">
               <label htmlFor="name" className={fieldLabelClass}>
-                Your Name <span className="text-sky-400">*</span>
+                Your Name <span className="text-accent">*</span>
               </label>
               <input
                 name="name"
@@ -73,7 +69,7 @@ export const ContactForm = () => {
             </div>
             <div className="mb-4">
               <label htmlFor="email" className={fieldLabelClass}>
-                Email Address <span className="text-sky-400">*</span>
+                Email Address <span className="text-accent">*</span>
               </label>
               <input
                 name="email"
@@ -86,7 +82,7 @@ export const ContactForm = () => {
             </div>
             <div className="mb-5">
               <label htmlFor="message" className={fieldLabelClass}>
-                Project Details / Message <span className="text-sky-400">*</span>
+                Project Details / Message <span className="text-accent">*</span>
               </label>
               <textarea
                 name="message"
@@ -100,22 +96,22 @@ export const ContactForm = () => {
             <div className="mt-auto flex flex-col sm:flex-row gap-3">
               <button
                 type="submit"
-                className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-slate-950 bg-gradient-to-r from-sky-400 to-teal-300 hover:from-sky-300 hover:to-teal-200 transition-all shadow-md text-sm cursor-pointer"
+                className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-on-accent bg-gradient-to-r from-accent to-accent-secondary hover:from-accent-hover hover:to-accent-secondary-hover transition-all shadow-md text-sm cursor-pointer"
               >
                 Send Message <ArrowRight size={16} />
               </button>
               <button
                 type="button"
                 onClick={copyEmail}
-                className="px-4 py-3 rounded-xl border border-white/10 bg-slate-900 text-slate-300 hover:text-white hover:border-white/20 transition-all text-xs font-mono inline-flex items-center justify-center gap-1.5 cursor-pointer"
+                className="px-4 py-3 rounded-xl border border-line/10 bg-surface text-ink-muted hover:text-ink hover:border-line/20 transition-all text-xs font-mono inline-flex items-center justify-center gap-1.5 cursor-pointer"
               >
                 {copied ? (
                   <>
-                    <Check size={14} className="text-emerald-400" /> Copied
+                    <Check size={14} className="text-success" /> Copied
                   </>
                 ) : (
                   <>
-                    <Copy size={14} className="text-slate-400" /> Copy Direct Email
+                    <Copy size={14} className="text-ink-subtle" /> Copy Direct Email
                   </>
                 )}
               </button>
@@ -123,7 +119,7 @@ export const ContactForm = () => {
           </form>
         </div>
 
-        <div className="w-full md:w-2/5 overflow-hidden transperent-card rounded-2xl flex-shrink-0 border border-white/10 shadow-xl hidden sm:block">
+        <div className="w-full md:w-2/5 overflow-hidden transperent-card rounded-2xl flex-shrink-0 border border-line/10 shadow-xl hidden sm:block">
           <img
             src={cimage}
             alt="Contact"
